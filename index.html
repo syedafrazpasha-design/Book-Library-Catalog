@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nexus Five - Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Book Library Catalog</h1>
+        <p>Nexus Five | Manage your books easily</p>
+    </header>
+
+    <div class="container">
+        <h2>Add a New Book</h2>
+
+        <input type="text" id="title" placeholder="Book Title">
+        <input type="text" id="author" placeholder="Author Name">
+
+        <select id="genre">
+            <option value="">Select Genre</option>
+            <option>Fiction</option>
+            <option>Science</option>
+            <option>Technology</option>
+            <option>Fantasy</option>
+            <option>Biography</option>
+            <option>Other</option>
+        </select>
+
+        <button onclick="addBook()">Add Book</button>
+
+        <h2>My Books</h2>
+        <input type="text" id="search" placeholder="Search books..." oninput="searchBooks()">
+
+        <div id="bookList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>v
